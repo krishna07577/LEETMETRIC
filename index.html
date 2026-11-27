@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEETMETRIC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="maincontainer">
+        <!-- heading
+        userinput
+        progess -->
+
+        <h1>LEETMETRIC</h1>
+
+        <div class="usercontainer">
+            <p>Enter username below:</p>
+
+            <div class="userinputcontainer">
+                <input type="text" placeholder="Enter your username" id="userinput">
+                <button id="searchbutton">Search</button>
+
+            </div>
+        </div>
+
+
+        <div class="statscontainer">
+            <div class="progress">
+                <div class="progressitem">
+                    <div class="easy circle">
+                        <span id="easylabel"></span>
+                        Easy
+                    </div>
+                
+                </div>
+
+                <div class="progressitem ">
+                    <div class="medium circle">
+                        <span id="mediumlabel"></span>
+                        Medium
+                    </div>
+                </div>
+
+                <div class="progressitem ">
+                    <div class="hard circle">
+                        <span id="hardlabel"></span>
+                        Hard
+                    </div>
+                </div>
+                
+                <div class="statscard">
+                    <!-- I will directly populate this card in js -->
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
